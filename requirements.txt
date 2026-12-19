@@ -1,0 +1,5 @@
+pywin32>=306
+pystray>=0.19.5
+Pillow>=10
+pyinstaller>=6
+pytest>=8

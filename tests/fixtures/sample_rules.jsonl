@@ -1,0 +1,2 @@
+{"type":"rule","rule":{"id":"example-site","name":"示例站点去跟踪","enabled":true,"priority":120,"match":{"hosts":["www.example.com"]},"action":{"type":"query","mode":"drop","params":["spm","from"]},"examples":[{"input":"https://www.example.com/article?spm=abc&from=share","expected":"https://www.example.com/article"}],"notes":"示例：仅删除 spm/from"}}
+{"type":"tracking_param","pattern":"custom_track_*","enabled":true,"note":"示例自定义跟踪参数"}
