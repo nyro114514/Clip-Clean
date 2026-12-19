@@ -2,6 +2,7 @@
 
 ClipClean 是一个 Windows 剪贴板链接清理托盘工具（Python + tkinter + pystray + SQLite）。
 本文件告诉 AI/自动化代理如何快速了解项目、管理链接规则与运行测试。
+发布流程、版本纪律与完整代码地图见 [MAINTENANCE.md](MAINTENANCE.md)。
 
 ## 关键位置
 - 规则管理指南：`clipclean/rules/ai_guide.md`（运行后同步到 `data/AI_GUIDE.md`）
